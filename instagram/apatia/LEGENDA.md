@@ -14,19 +14,21 @@ Ordem: 1 gancho, 2 a palavra, 3 não é seletiva, 4 apatia e depressão, 5 Hunti
 
 "Ele não quer mais nada." "Ela ficou acomodada."
 
-Quem convive com doença de Huntington, Parkinson, paralisia supranuclear progressiva ou demência com corpos de Lewy conhece essas frases. Muitas vezes o nome do que está acontecendo é apatia: menos interesse, menos espontaneidade, menos motivação, menos iniciativa. É sintoma da doença, não preguiça nem má vontade.
+Quem convive com Huntington, Parkinson, paralisia supranuclear progressiva ou demência com corpos de Lewy já ouviu essas frases. Muitas vezes, o nome certo é apatia: menos iniciativa, menos interesse, menos resposta emocional. É sintoma da doença. Não é preguiça nem má vontade.
 
-Para a família: dar nome ajuda. Rotina, atividades com programa e menos estímulo ao mesmo tempo fazem parte do manejo. Conte ao médico o que mudou no dia a dia.
+Também não é o "pra isso eu sou apático" do dia a dia. Na apatia de verdade, a mudança dura semanas, aparece em várias áreas da vida ao mesmo tempo e atrapalha a rotina.
 
-Sobre remédios: alguns antidepressivos já foram associados a mais apatia em estudos na doença de Parkinson. Isso é assunto para a consulta, não motivo para parar ou trocar remédio por conta própria. Este post não faz diagnóstico.
+Para a família: dar nome alivia a culpa. Rotina, atividades planejadas e menos estímulo de uma vez ajudam. Conte ao médico o que mudou.
 
-Para o colega: apatia não é depressão, embora as duas andem juntas. O sofrimento subjetivo ajuda a separar, a anedonia não. Procure as duas, reveja sedativos e não espere muito da receita.
+Sobre remédios: na doença de Parkinson, alguns antidepressivos já foram associados a mais apatia. É assunto para a consulta. Não pare nem troque remédio por conta própria, porque a depressão sem tratamento também piora a apatia.
 
-Conteúdo educativo. Não substitui consulta médica nem autoriza mudar medicação por conta própria.
+Para o colega: apatia não é depressão, mas as duas andam juntas. O sofrimento subjetivo ajuda a separar; a anedonia, não. Procure as duas, reveja sedativos e ouça quem convive com o paciente.
 
-Referências completas no link da bio.
+Salve e envie a quem cuida.
 
-#apatia #doencadehuntington #parkinson #neurologia #disturbiosdomovimento #cuidadores #neuromov
+Conteúdo educativo. Não substitui consulta médica, não faz diagnóstico e não autoriza mudar medicação por conta própria. Referências completas no link da bio.
+
+#apatia #doencadehuntington #doencadeparkinson #demenciacomcorposdelewy #neurologia #disturbiosdomovimento #cuidadores #neuromov
 
 ## De onde vem cada afirmação
 
@@ -69,3 +71,5 @@ Todo o conteúdo saiu dos módulos do NeuroMov (Huntington, Psiquiátrico do Par
 Uma diferença em relação ao app: a referência de Timmer aparece no módulo como "2017;0:1-10 (publicado online)"; aqui foi usada a paginação definitiva do PubMed, 17(5):359-368.
 
 Ficou de fora, de propósito: a pior sobrevida da PSP com escores altos de apatia, os ensaios de rivastigmina, piribedil, rotigotina e safinamida, e a apatia após estimulação cerebral profunda.
+
+Na legenda, "ouça quem convive com o paciente" vem de Miller 2021 (texto integral): os problemas de memória tornam o autorrelato pouco confiável, e os critérios incorporam a observação de um informante, clínico ou cuidador.
